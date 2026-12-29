@@ -6,3 +6,6 @@ bin/
 obj/
 *.user
 *.suo
+*.mdf
+*.ldf
+*.ndf
