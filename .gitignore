@@ -1,0 +1,8 @@
+DataGeneration/csv/
+*.csv
+*.bak
+.vs/
+bin/
+obj/
+*.user
+*.suo
